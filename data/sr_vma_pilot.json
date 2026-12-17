@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T02:26:03.719488+00:00",
+  "checked_at_utc": "2026-12-17T09:52:05.791701+00:00",
   "source": "https://vmaapi.sr.se/api/v3/alerts",
   "mode": "read_only_aggregate_pilot",
   "public_alert_feed_enabled": false,
